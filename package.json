@@ -1,0 +1,15 @@
+{
+  "name": "hopenghu-landing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint:html": "html-validate index.html",
+    "lint:css": "stylelint styles.css",
+    "test": "npm run lint:html && npm run lint:css"
+  },
+  "devDependencies": {
+    "html-validate": "^8.5.0",
+    "stylelint": "^16.8.2",
+    "stylelint-config-standard": "^36.0.0"
+  }
+}
