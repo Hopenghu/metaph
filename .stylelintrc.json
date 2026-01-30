@@ -1,0 +1,12 @@
+{
+  "extends": ["stylelint-config-standard"],
+  "rules": {
+    "property-no-unknown": [true, { "ignoreProperties": ["color-scheme"] }],
+    "custom-property-empty-line-before": null,
+    "declaration-empty-line-before": null,
+    "color-hex-length": null,
+    "color-function-notation": null,
+    "alpha-value-notation": null,
+    "media-feature-range-notation": null
+  }
+}
